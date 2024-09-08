@@ -1,7 +1,7 @@
 ISO Download
 
 ---
-**NOTE**
+[!NOTE]
 
 ISO is 64bit only.
 
