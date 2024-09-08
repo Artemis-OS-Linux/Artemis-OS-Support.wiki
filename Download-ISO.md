@@ -10,7 +10,7 @@ ISO Download
 
 <a href="http://example.com/" target="_blank">Hello, world!</a>
 
-[Link](https://example.org/ "title" target="_blank")
+<li><a href="https://github.com/Artemis-OS-Linux/Artemis-OS/wiki"target="”_blank”">WIKI</a></li>
 
 
 
