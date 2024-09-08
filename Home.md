@@ -5,7 +5,7 @@ Welcome to the Artemis-OS wiki!
 
 #### Table of Contents
 
-- [Download ISO](#Download-ISO)
+- [Download ISO](/Download-ISO)
 - [Indent](#indent)
 - [Center](#center)
 - [Color](#color)
