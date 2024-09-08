@@ -3,8 +3,7 @@ ISO Download
 [!NOTE]
 ISO is 64bit only.
 
-<div class="notecard note">
-  <p><strong>Note:</strong> This is how you write a note.</p>
-  <p>It can have multiple lines.</p>
-</div>
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
 
