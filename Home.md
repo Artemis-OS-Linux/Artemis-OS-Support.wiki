@@ -1,4 +1,4 @@
-Welcome to the Artemis-OS wiki!
+Welcome to the Artemis-OS wiki.
 
 
 #### Table of Contents
